@@ -1,14 +1,3 @@
-# General usage example
-
-This is an example of the general usage:
-
-    require 'simple_scripting/argv'
-    
-    options = SimpleScripting::Argv.decode(
-      ['-k', '--keep-previous', "Keep one previous version (the latest)"],
-      ['-n', '--dry-run', "Dry run; doesn't remove any package"],
-    )
-
 # Switches
 
 Switches are defined as arrays; in the result, the key is the long (or, if not present, the short one) version name, as symbol (ie. `:xxx`):
