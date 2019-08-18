@@ -6,6 +6,12 @@ Switches are defined as arrays; in the result, the key is the long (or, if not p
 
 If `VALUENAME` is not specified, the switch is considered a boolean, and evaluates to true/false.
 
+If `VALUENAME` includes commas, eg.:
+
+    ['-a', '--my-array V1,V2,...', 'Pass an array of values']
+
+The switch argument is automatically decoded into an array, in this case `{my_array: [...]}`.
+
 The switches `-h` and `--help` are added automatically.
 
 # Arguments
