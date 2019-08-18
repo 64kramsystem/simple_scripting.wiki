@@ -8,9 +8,10 @@ If `VALUENAME` is not specified, the switch is considered a boolean, and evaluat
 
 If `VALUENAME` includes commas, eg.:
 
-    ['-a', '--my-array V1,V2,...', 'Pass an array of values']
+    ['-a', '--my-array V1,V2,...', 'Pass an array of values'] # definition
+    $ my_command -a 1,2,3                                     # command
 
-The switch argument is automatically decoded into an array, in this case `{my_array: [...]}`.
+The switch argument is automatically decoded into an array of strings, in this case `{my_array: ["1", "2", "3"]}`.
 
 The switches `-h` and `--help` are added automatically.
 
